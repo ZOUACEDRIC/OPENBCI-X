@@ -4,9 +4,8 @@ Synthetic output is illustrative only; it is not physiological ground truth
 and must never be presented as human EEG or used to validate clinical claims.
 """
 
-from dataclasses import dataclass
-
 import numpy as np
+from dataclasses import dataclass
 
 
 DEFAULT_CHANNELS = ("F3", "F4", "C3", "C4", "Cz", "P3", "P4", "Oz")
