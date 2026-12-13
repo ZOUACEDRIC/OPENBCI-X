@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Project roadmap
+    url: https://github.com/ZOUACEDRIC/OPENBCI-X/blob/main/ROADMAP.md
+    about: See planned milestones and find an area to contribute.
+  - name: Contribution guide
+    url: https://github.com/ZOUACEDRIC/OPENBCI-X/blob/main/CONTRIBUTING.md
+    about: Read the development setup and pull request workflow.
+  - name: Safety and privacy
+    url: https://github.com/ZOUACEDRIC/OPENBCI-X/blob/main/docs/SAFETY.md
+    about: Review project scope, participant protection and device safety.
