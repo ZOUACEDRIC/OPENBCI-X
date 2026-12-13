@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use OPENBCI-X in research, please cite the repository and the specific version you used."
+title: "OPENBCI-X"
+type: software
+authors:
+  - family-names: Zoua
+    given-names: Cedric
+repository-code: "https://github.com/ZOUACEDRIC/OPENBCI-X"
+license: Apache-2.0
