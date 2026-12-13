@@ -4,8 +4,6 @@ Synthetic output is illustrative only; it is not physiological ground truth
 and must never be presented as human EEG or used to validate clinical claims.
 """
 
-from __future__ import annotations
-
 from dataclasses import dataclass
 
 import numpy as np
@@ -48,7 +46,7 @@ def generate_synthetic_eeg(
         raise ValueError("at least one channel is required")
 
     rng = np.random.default_rng(seed)
-    n_samples = int(round(duration_seconds * sampling_rate))
+    n_samples = round(duration_seconds * sampling_rate)
     times = np.arange(n_samples, dtype=float) / sampling_rate
     labels = np.zeros(n_samples, dtype=np.int64)
     epoch_seconds = 2.0
