@@ -2,6 +2,8 @@
 
 **Open-source EEG, brain-computer interface (BCI), AI and robotics research.**
 
+[![Tests](https://github.com/ZOUACEDRIC/OPENBCI-X/actions/workflows/tests.yml/badge.svg)](https://github.com/ZOUACEDRIC/OPENBCI-X/actions/workflows/tests.yml) [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE) [![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
 OPENBCI-X is an independent, community-driven educational and research project exploring non-invasive EEG acquisition, signal processing, machine learning and safe control of external devices.
 
 > OPENBCI-X is not affiliated with, endorsed by, or a reproduction of Neuralink. It does not develop human implants, diagnose medical conditions, or claim to read arbitrary thoughts.
@@ -62,6 +64,10 @@ docs/               Architecture, safety and research notes
 4. **Honest evaluation.** Report balanced accuracy, F1, confusion matrices and held-out-session performance where possible. Avoid data leakage.
 5. **Privacy by design.** Do not commit identifiable EEG, personal information, credentials or private participant data.
 6. **Open collaboration.** Welcome beginners, students, engineers and researchers.
+
+## Join the community
+
+New here? [Introduce yourself in the welcome issue](https://github.com/ZOUACEDRIC/OPENBCI-X/issues/5). Browse [open contribution tasks](https://github.com/ZOUACEDRIC/OPENBCI-X/issues) and help shape the project. Beginners are welcome.
 
 ## Contributing
 
