@@ -56,6 +56,8 @@ docs/               Architecture, safety and research notes
 .github/            Issue and pull-request templates, CI
 ```
 
+Before proposing a public EEG dataset, read the [dataset provenance guide](docs/DATASET_PROVENANCE.md).
+
 ## Research principles
 
 1. **Non-invasive first.** This project is limited to scalp EEG and public or properly consented datasets.
