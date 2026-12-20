@@ -41,10 +41,11 @@ source .venv/bin/activate
 python -m pip install --upgrade pip
 python -m pip install -e ".[dev]"
 python examples/generate_synthetic_eeg.py
+python examples/signal_quality_demo.py
 pytest
 ```
 
-The example writes a synthetic CSV file to `data/generated/`. These are simulated signals, not human recordings.
+The example writes a synthetic CSV file to `data/generated/`. These are simulated signals, not human recordings. The signal-quality demo prints descriptive metrics for synthetic clipping, line-noise-like and transient artefacts; see [docs/SIGNAL_QUALITY.md](docs/SIGNAL_QUALITY.md) for definitions and limitations.
 
 ## Repository map
 
