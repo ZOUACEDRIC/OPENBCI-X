@@ -46,6 +46,36 @@ pytest
 
 The example writes a synthetic CSV file to `data/generated/`. These are simulated signals, not human recordings.
 
+## Visualizing synthetic EEG
+
+`examples/plot_synthetic_eeg.py` plots each of the eight synthetic channels on its own labelled axis (channel name and microvolts on the vertical axis, time in seconds on the horizontal axis). The finished figure is clearly titled as synthetic EEG and states that the signals are not human recordings.
+
+Matplotlib is an optional dependency, provided by the `analysis` extra in `pyproject.toml`. Install it before plotting:
+
+```bash
+python -m pip install -e ".[analysis]"   # or: python -m pip install matplotlib
+```
+
+Then plot a fresh synthetic recording, or a CSV written by the generator example. Paths are command-line options with relative defaults, so nothing is hard-coded to a specific machine:
+
+```bash
+# Generate a recording and plot it (writes data/generated/synthetic_eeg.png):
+python examples/plot_synthetic_eeg.py
+
+# Plot a CSV produced earlier by examples/generate_synthetic_eeg.py:
+python examples/plot_synthetic_eeg.py \
+  --input data/generated/synthetic_eeg.csv \
+  --output data/generated/my_plot.png
+
+# Open the plot in a window instead of (or in addition to) saving a PNG:
+python examples/plot_synthetic_eeg.py --show
+
+# See all options:
+python examples/plot_synthetic_eeg.py --help
+```
+
+When `--input` is not given, `--duration-seconds`, `--sampling-rate` and `--seed` control the generated recording (defaults: 12 seconds, 250 Hz, seed 42).
+
 ## Repository map
 
 ```text
