@@ -16,7 +16,7 @@ This roadmap is aspirational and will change as contributors review feasibility 
 - [ ] Reproducible tests and tutorial
 
 ## M2 — Signal processing
-- [ ] Band-power feature extraction
+- [x] Band-power feature extraction
 - [ ] Epoching and event metadata
 - [ ] Baseline comparisons and quality checks
 - [ ] MNE-Python integration
