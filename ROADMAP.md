@@ -11,7 +11,7 @@ This roadmap is aspirational and will change as contributors review feasibility 
 ## M1 — Software-only EEG laboratory
 - [ ] Deterministic synthetic multichannel EEG generator
 - [ ] Export generated signals and metadata
-- [ ] Visualization example
+- [x] Visualization example
 - [ ] Basic filtering and artifact demonstration
 - [ ] Reproducible tests and tutorial
 
